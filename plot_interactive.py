@@ -148,4 +148,4 @@ fig.update_layout(
 )
 
 fig.update_xaxes(showgrid=True, gridwidth=1, gridcolor="LightGray")
-fig.show()
+fig.write_html("index.html")
