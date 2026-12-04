@@ -1,0 +1,36 @@
+name: Aktualizacja pogody Fitz Roy
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobranie kodu z repozytorium
+        uses: actions/checkout@v4
+
+      - name: Konfiguracja Pythona
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalacja bibliotek
+        run: pip install requests python-dotenv pandas plotly
+
+      - name: Pobranie świeżej prognozy z Windguru
+        env:
+          WG_API_KEY: ${{ secrets.WG_API_KEY }}
+        run: python main.py
+
+      - name: Wygenerowanie wykresów HTML
+        run: python plot_interactive.py
+
+      - name: Zapisanie zaktualizowanych danych na GitHub
+        run: |
+          git config --global user.name "Weather Bot"
+          git config --global user.email "bot@users.noreply.github.com"
+          git add forecast.json index.html
+          git diff --staged --quiet || (git commit -m "Auto-aktualizacja prognozy" && git push)
