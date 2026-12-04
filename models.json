@@ -1,0 +1,3551 @@
+{
+  "models": [
+    {
+      "model": "gfs",
+      "id": 3,
+      "name": "GFS 13 km",
+      "long_name": "GFS 13 km (World)",
+      "resolution_km": 13,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 378,
+        "step": 1
+      },
+      "wave": false,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -90,
+          90
+        ],
+        "lon": [
+          -180,
+          179.75
+        ]
+      },
+      "update_time": "+4 hours +45 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:47:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "gfswh",
+      "id": 84,
+      "name": "GFS-Wave 16 km",
+      "long_name": "GFS-Wave 16 km (waves)",
+      "resolution_km": 16,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 378,
+        "step": 1
+      },
+      "wave": true,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -15,
+          52.17
+        ],
+        "lon": [
+          -180,
+          180
+        ]
+      },
+      "update_time": "+4 hours +40 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:38:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "gfsw",
+      "id": 83,
+      "name": "GFS-Wave 25 km",
+      "long_name": "GFS-Wave 25 km (waves)",
+      "resolution_km": 25,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 378,
+        "step": 1
+      },
+      "wave": true,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -90,
+          90
+        ],
+        "lon": [
+          -180,
+          180
+        ]
+      },
+      "update_time": "+4 hours +40 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:37:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "ifs",
+      "id": 117,
+      "name": "IFS-HRES 9 km",
+      "long_name": "IFS-HRES 9 km (World)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 354,
+        "step": 1
+      },
+      "wave": false,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -90,
+          90
+        ],
+        "lon": [
+          -180,
+          179.95
+        ]
+      },
+      "update_time": "+7 hours +40 minutes",
+      "source": {
+        "provider": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
+        "attribution": "Based on data and products of ECMWF (© ECMWF, www.ecmwf.int), CC BY 4.0. Modified by Windguru. ECMWF accepts no liability for errors or omissions.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.ecmwf.int"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:44:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "ifsw",
+      "id": 118,
+      "name": "IFS-WAM 9 km",
+      "long_name": "IFS-WAM 9 km (waves)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 354,
+        "step": 1
+      },
+      "wave": true,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -78.05,
+          84.45
+        ],
+        "lon": [
+          -180,
+          179.95
+        ]
+      },
+      "update_time": "+7 hours +0 minutes",
+      "source": {
+        "provider": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
+        "attribution": "Based on data and products of ECMWF (© ECMWF, www.ecmwf.int), CC BY 4.0. Modified by Windguru. ECMWF accepts no liability for errors or omissions.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.ecmwf.int"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:44:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "mfwam",
+      "id": 129,
+      "name": "MFWAM 10 km",
+      "long_name": "MFWAM 10 km (waves)",
+      "resolution_km": 10,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 102,
+        "step": 3
+      },
+      "wave": true,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -77.25,
+          81.25
+        ],
+        "lon": [
+          -180,
+          179.95
+        ]
+      },
+      "update_time": "+4 hours +35 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:45:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "huwrf",
+      "id": 102,
+      "name": "WRF 1.5 km",
+      "long_name": "WRF 1.5 km (Hungary)",
+      "resolution_km": 1.5,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 36,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          44.321,
+          49.944
+        ],
+        "lon": [
+          13.928,
+          24.533
+        ]
+      },
+      "update_time": "+3 hours +45 minutes",
+      "source": {
+        "provider": "HungaroMet Hungarian Meteorological Service",
+        "attribution": "Source: HungaroMet, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://odp.met.hu"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T15:42:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfczs",
+      "id": 32,
+      "name": "WRF 3 km",
+      "long_name": "WRF 3 km (CZ)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          46.903,
+          52.42
+        ],
+        "lon": [
+          10.04,
+          21.392
+        ]
+      },
+      "update_time": "+8 hours +20 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-01T18:00:00Z",
+        "updated": "2026-12-02T03:03:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwgcan",
+      "id": 930,
+      "name": "ICON-WG* 500 m – 2 km",
+      "long_name": "ICON-WG* 500 m – 2 km (Canary)",
+      "resolution_km": 0.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          25.795,
+          33.125
+        ],
+        "lon": [
+          -18.475,
+          -8.195
+        ]
+      },
+      "update_time": "+3 hours +45 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T15:41:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwgcpt",
+      "id": 947,
+      "name": "ICON-WG* 500 m – 2 km",
+      "long_name": "ICON-WG* 500 m – 2 km (Cape Town)",
+      "resolution_km": 0.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -35.515,
+          -31.565
+        ],
+        "lon": [
+          16.835,
+          22.105
+        ]
+      },
+      "update_time": "+4 hours +5 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:02:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwghaw",
+      "id": 951,
+      "name": "ICON-WG* 500 m – 2 km",
+      "long_name": "ICON-WG* 500 m – 2 km (Hawaii)",
+      "resolution_km": 0.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          17.905,
+          22.515
+        ],
+        "lon": [
+          -159.005,
+          -153.625
+        ]
+      },
+      "update_time": "+6 hours +0 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:57:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwgibs",
+      "id": 929,
+      "name": "ICON-WG* 1–2 km",
+      "long_name": "ICON-WG* 1–2 km (Iberia)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          32.935,
+          40.755
+        ],
+        "lon": [
+          -10.935,
+          0.675
+        ]
+      },
+      "update_time": "+6 hours +30 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:28:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwghr",
+      "id": 925,
+      "name": "ICON-WG* 500 m – 2 km",
+      "long_name": "ICON-WG* 500 m – 2 km (Adriatic)",
+      "resolution_km": 0.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          41.015,
+          46.615
+        ],
+        "lon": [
+          11.555,
+          20.135
+        ]
+      },
+      "update_time": "+4 hours +45 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:44:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwgaeg",
+      "id": 941,
+      "name": "ICON-WG* 1–2 km",
+      "long_name": "ICON-WG* 1–2 km (Aegean)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          34.375,
+          41.565
+        ],
+        "lon": [
+          19.335,
+          31.245
+        ]
+      },
+      "update_time": "+5 hours +10 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:10:03Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwglev",
+      "id": 944,
+      "name": "ICON-WG* 1–2 km",
+      "long_name": "ICON-WG* 1–2 km (Israel/Cyprus/Egypt)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          26.135,
+          37.125
+        ],
+        "lon": [
+          31.785,
+          36.685
+        ]
+      },
+      "update_time": "+6 hours +50 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:51:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwgmru",
+      "id": 958,
+      "name": "ICON-WG* 1–2 km",
+      "long_name": "ICON-WG* 1–2 km (Mauritius)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -22.505,
+          -18.905
+        ],
+        "lon": [
+          54.085,
+          59.105
+        ]
+      },
+      "update_time": "+5 hours +25 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:22:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iwgtwn",
+      "id": 955,
+      "name": "ICON-WG* 1–2 km",
+      "long_name": "ICON-WG* 1–2 km (Taiwan)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          20.815,
+          26.705
+        ],
+        "lon": [
+          116.905,
+          123.025
+        ]
+      },
+      "update_time": "+7 hours +10 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:08:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfct",
+      "id": 914,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Cape Town)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -34.968,
+          -32.454
+        ],
+        "lon": [
+          17.41,
+          19.634
+        ]
+      },
+      "update_time": "+6 hours +0 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:57:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfhru",
+      "id": 902,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Croatia)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          41.899,
+          45.768
+        ],
+        "lon": [
+          13.009,
+          18.37
+        ]
+      },
+      "update_time": "+5 hours +40 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:37:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "alacz",
+      "id": 108,
+      "name": "ALADIN 1 km",
+      "long_name": "ALADIN 1 km (CZ)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 72,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          48.494,
+          51.106
+        ],
+        "lon": [
+          11.993,
+          19.013
+        ]
+      },
+      "update_time": "+3 hours +45 minutes",
+      "source": {
+        "provider": "Czech Hydrometeorological Institute (CHMI)",
+        "attribution": "Source: Czech Hydrometeorological Institute (CHMI), CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.chmi.cz"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T15:24:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromehd",
+      "id": 52,
+      "name": "AROME-FR 1.3 km",
+      "long_name": "AROME-FR 1.3 km (France+)",
+      "resolution_km": 1.3,
+      "period_h": 3,
+      "hours": {
+        "start": 1,
+        "end": 51,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          37.5,
+          55.4
+        ],
+        "lon": [
+          -12,
+          16
+        ]
+      },
+      "update_time": "+2 hours +55 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T09:00:00Z",
+        "updated": "2026-12-04T13:18:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "mfwamfr",
+      "id": 130,
+      "name": "MFWAM-FR 2.5 km",
+      "long_name": "MFWAM-FR 2.5 km (waves France+)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 48,
+        "step": 1
+      },
+      "wave": true,
+      "pro": true,
+      "extent": {
+        "lat": [
+          38.013,
+          53.013
+        ],
+        "lon": [
+          -8.013,
+          12.013
+        ]
+      },
+      "update_time": "+4 hours +35 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:23:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iconch1",
+      "id": 114,
+      "name": "ICON-CH 1 km",
+      "long_name": "ICON-CH 1 km (Switzerland+)",
+      "resolution_km": 1,
+      "period_h": 3,
+      "hours": {
+        "start": 0,
+        "end": 33,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          42.101,
+          50.43
+        ],
+        "lon": [
+          -0.716,
+          17.597
+        ]
+      },
+      "update_time": "+2 hours +5 minutes",
+      "source": {
+        "provider": "Federal Office of Meteorology and Climatology MeteoSwiss",
+        "attribution": "Source: MeteoSwiss, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://opendatadocs.meteoswiss.ch"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T14:02:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "metno",
+      "id": 103,
+      "name": "MET Nordic 1 km",
+      "long_name": "MET Nordic 1 km (Scandinavia)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 58,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          52.29,
+          73.863
+        ],
+        "lon": [
+          -11.78,
+          41.78
+        ]
+      },
+      "update_time": "+0 hours +55 minutes",
+      "source": {
+        "provider": "Norwegian Meteorological Institute (MET Norway)",
+        "attribution": "Based on data from MET Norway, NLOD 2.0 / CC BY 4.0. Modified by Windguru.",
+        "license": "NLOD 2.0 / CC BY 4.0",
+        "license_url": "https://data.norge.no/nlod/en/2.0",
+        "url": "https://thredds.met.no"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T12:53:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "cosmode",
+      "id": 44,
+      "name": "ICON 2.2 km",
+      "long_name": "ICON 2.2 (Germany+)",
+      "resolution_km": 2.2,
+      "period_h": 1,
+      "hours": {
+        "start": 0,
+        "end": 46,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          43.17,
+          58.07
+        ],
+        "lon": [
+          -3.93,
+          20.31
+        ]
+      },
+      "update_time": "+1 hours +30 minutes",
+      "source": {
+        "provider": "Deutscher Wetterdienst (DWD)",
+        "attribution": "Data basis: Deutscher Wetterdienst, own elements added/modified by Windguru. CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.dwd.de"
+      },
+      "status": {
+        "run": "2026-12-04T14:00:00Z",
+        "updated": "2026-12-04T14:45:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "alace",
+      "id": 107,
+      "name": "ALADIN 2.3 km",
+      "long_name": "ALADIN 2.3 km (Central Europe+)",
+      "resolution_km": 2.3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 72,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          38.589,
+          57.221
+        ],
+        "lon": [
+          -4.676,
+          34.365
+        ]
+      },
+      "update_time": "+3 hours +45 minutes",
+      "source": {
+        "provider": "Czech Hydrometeorological Institute (CHMI)",
+        "attribution": "Source: Czech Hydrometeorological Institute (CHMI), CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.chmi.cz"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T15:33:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfgis",
+      "id": 37,
+      "name": "WRF 3 km",
+      "long_name": "WRF 3 km (Gibraltar)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          33.666,
+          40.122
+        ],
+        "lon": [
+          -10.871,
+          0.287
+        ]
+      },
+      "update_time": "+9 hours +5 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-01T18:00:00Z",
+        "updated": "2026-12-02T03:58:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfil",
+      "id": 90,
+      "name": "WRF 3 km",
+      "long_name": "WRF 3 km (Israel+)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          25.983,
+          35.97
+        ],
+        "lon": [
+          30.433,
+          38.377
+        ]
+      },
+      "update_time": "+8 hours +5 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-01T18:00:00Z",
+        "updated": "2026-12-02T02:02:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfgri",
+      "id": 98,
+      "name": "WRF 3 km",
+      "long_name": "WRF 3 km (Aegean Sea)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          33.912,
+          40.756
+        ],
+        "lon": [
+          18.581,
+          30.622
+        ]
+      },
+      "update_time": "+6 hours +10 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-01T18:00:00Z",
+        "updated": "2026-12-02T00:09:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfisrf",
+      "id": 964,
+      "name": "WRF* 1–3 km",
+      "long_name": "WRF* 1–3 km (Israel/Cyprus)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          30.845,
+          36.065
+        ],
+        "lon": [
+          31.425,
+          36.585
+        ]
+      },
+      "update_time": "+7 hours +35 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "composite": {
+        "models": [
+          "uwrfxisr",
+          "uwrfcy",
+          "uwrfis"
+        ],
+        "resolution_km": [
+          1,
+          3
+        ]
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:32:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfcy",
+      "id": 924,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Cyprus)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          34.415,
+          35.571
+        ],
+        "lon": [
+          32.134,
+          34.289
+        ]
+      },
+      "update_time": "+7 hours +30 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:27:04Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfis",
+      "id": 923,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Israel)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          31.52,
+          33.198
+        ],
+        "lon": [
+          34.406,
+          35.771
+        ]
+      },
+      "update_time": "+7 hours +30 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:27:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfxisr",
+      "id": 963,
+      "name": "WRF* 3 km",
+      "long_name": "WRF* 3 km (Isr/Cyp)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          30.812,
+          36.082
+        ],
+        "lon": [
+          31.401,
+          36.614
+        ]
+      },
+      "update_time": "+7 hours +30 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:27:09Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfcas",
+      "id": 42,
+      "name": "WRF 3 km",
+      "long_name": "WRF 3 km (Canary)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          26.008,
+          30.993
+        ],
+        "lon": [
+          -19.038,
+          -11.485
+        ]
+      },
+      "update_time": "+11 hours +45 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T11:42:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "harmnl",
+      "id": 48,
+      "name": "HARM-NL 2 km",
+      "long_name": "HARM-NL 2 km (Netherlands)",
+      "resolution_km": 2,
+      "period_h": 1,
+      "hours": {
+        "start": 0,
+        "end": 60,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          48.988,
+          56.011
+        ],
+        "lon": [
+          -0.015,
+          11.305
+        ]
+      },
+      "update_time": "+3 hours +10 minutes",
+      "source": {
+        "provider": "Royal Netherlands Meteorological Institute (KNMI)",
+        "attribution": "Source: KNMI, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://dataplatform.knmi.nl"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T15:08:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "harmdk",
+      "id": 109,
+      "name": "HARM-DK 2 km",
+      "long_name": "HARM-DK 2 km (NW Europe)",
+      "resolution_km": 2,
+      "period_h": 3,
+      "hours": {
+        "start": 0,
+        "end": 60,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          37.694,
+          69.915
+        ],
+        "lon": [
+          -43.2,
+          40.086
+        ]
+      },
+      "update_time": "+3 hours +0 minutes",
+      "source": {
+        "provider": "Danish Meteorological Institute (DMI)",
+        "attribution": "Source: Danish Meteorological Institute (DMI), CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://opendatadocs.dmi.govcloud.dk"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T14:57:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "cosmo2i",
+      "id": 104,
+      "name": "ICON-2I 2.2 km",
+      "long_name": "ICON-2I 2.2 km (Italy)",
+      "resolution_km": 2.2,
+      "period_h": 12,
+      "hours": {
+        "start": 0,
+        "end": 72,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          33.697,
+          48.91
+        ],
+        "lon": [
+          2.988,
+          22.004
+        ]
+      },
+      "update_time": "+3 hours +50 minutes",
+      "source": {
+        "provider": "Agenzia ItaliaMeteo / Arpae Emilia-Romagna",
+        "attribution": "Source: National Agency for Meteorology and Climatology ItaliaMeteo - Arpae, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://meteohub.agenziaitaliameteo.it"
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T03:49:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfptf",
+      "id": 926,
+      "name": "WRF* 1–3 km",
+      "long_name": "WRF* 1–3 km (PT/Tarifa)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          34.395,
+          41.455
+        ],
+        "lon": [
+          -11.245,
+          -2.845
+        ]
+      },
+      "update_time": "+9 hours +20 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "composite": {
+        "models": [
+          "uwrfxptt",
+          "uwrfpt",
+          "uwrftar"
+        ],
+        "resolution_km": [
+          1,
+          3
+        ]
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T15:16:03Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfpt",
+      "id": 907,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (South Portugal)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          36.516,
+          40.039
+        ],
+        "lon": [
+          -10.098,
+          -7.53
+        ]
+      },
+      "update_time": "+9 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T15:12:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrftar",
+      "id": 908,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Tarifa)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          35.57,
+          36.996
+        ],
+        "lon": [
+          -6.771,
+          -4.006
+        ]
+      },
+      "update_time": "+9 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T15:12:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfxptt",
+      "id": 909,
+      "name": "WRF* 3 km",
+      "long_name": "WRF* 3 km (PT/Tar)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          34.38,
+          41.472
+        ],
+        "lon": [
+          -11.267,
+          -2.839
+        ]
+      },
+      "update_time": "+9 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T15:12:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromehu",
+      "id": 91,
+      "name": "AROME-HU 2.5 km",
+      "long_name": "AROME-HU 2.5 km (Hungary)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          44.888,
+          49.513
+        ],
+        "lon": [
+          14.288,
+          24.313
+        ]
+      },
+      "update_time": "+2 hours +30 minutes",
+      "source": {
+        "provider": "HungaroMet Hungarian Meteorological Service",
+        "attribution": "Source: HungaroMet, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://odp.met.hu"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T14:40:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromeio",
+      "id": 92,
+      "name": "AROME-FR 2.5 km",
+      "long_name": "AROME-FR 2.5 km (Indian Ocean)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -25.913,
+          -3.438
+        ],
+        "lon": [
+          32.738,
+          67.613
+        ]
+      },
+      "update_time": "+8 hours +20 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T14:17:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromepo",
+      "id": 95,
+      "name": "AROME-FR 2.5 km",
+      "long_name": "AROME-FR 2.5 km (French Polynesia)",
+      "resolution_km": 2.5,
+      "period_h": 12,
+      "hours": {
+        "start": 1,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -25.263,
+          -12.588
+        ],
+        "lon": [
+          -157.513,
+          -144.488
+        ]
+      },
+      "update_time": "+7 hours +35 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T07:32:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromean",
+      "id": 93,
+      "name": "AROME-FR 2.5 km",
+      "long_name": "AROME-FR 2.5 km (Caribbean)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          9.688,
+          22.913
+        ],
+        "lon": [
+          -75.313,
+          -51.688
+        ]
+      },
+      "update_time": "+7 hours +45 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:42:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromenc",
+      "id": 94,
+      "name": "AROME-FR 2.5 km",
+      "long_name": "AROME-FR 2.5 km (New Caledonia)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -26.013,
+          -13.738
+        ],
+        "lon": [
+          158.488,
+          171.513
+        ]
+      },
+      "update_time": "+7 hours +35 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:32:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromegu",
+      "id": 96,
+      "name": "AROME-FR 2.5 km",
+      "long_name": "AROME-FR 2.5 km (French Guiana)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          1.038,
+          8.963
+        ],
+        "lon": [
+          -56.763,
+          -46.288
+        ]
+      },
+      "update_time": "+7 hours +30 minutes",
+      "source": {
+        "provider": "Météo-France",
+        "attribution": "Information created from Météo-France data (Licence Ouverte / Etalab 2.0). Modified by Windguru.",
+        "license": "Licence Ouverte / Etalab 2.0",
+        "license_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "url": "https://meteo.data.gouv.fr"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:27:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "harmfi",
+      "id": 99,
+      "name": "HARM-FI 2.5 km",
+      "long_name": "HARM-FI 2.5 km (Scandinavia)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 66,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          49.749,
+          75.238
+        ],
+        "lon": [
+          -18.13,
+          54.252
+        ]
+      },
+      "update_time": "+4 hours +5 minutes",
+      "source": {
+        "provider": "Finnish Meteorological Institute (FMI)",
+        "attribution": "Source: Finnish Meteorological Institute (FMI), CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://en.ilmatieteenlaitos.fi/open-data"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:04:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "aromeat",
+      "id": 120,
+      "name": "C-LAEF 1 km",
+      "long_name": "C-LAEF 1 km (Central Europe)",
+      "resolution_km": 1,
+      "period_h": 3,
+      "hours": {
+        "start": 1,
+        "end": 60,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          42.996,
+          51.503
+        ],
+        "lon": [
+          5.025,
+          22.571
+        ]
+      },
+      "update_time": "+4 hours +35 minutes",
+      "source": {
+        "provider": "GeoSphere Austria",
+        "attribution": "Source: GeoSphere Austria, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://data.hub.geosphere.at"
+      },
+      "status": {
+        "run": "2026-12-04T09:00:00Z",
+        "updated": "2026-12-04T13:31:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfeg",
+      "id": 918,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Egypt)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          26.469,
+          28.767
+        ],
+        "lon": [
+          33.135,
+          35.041
+        ]
+      },
+      "update_time": "+7 hours +50 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:47:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfalp",
+      "id": 97,
+      "name": "Zephr-HD 1 km",
+      "long_name": "Zephr-HD 1 km (Alps)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 61,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          42.623,
+          49.377
+        ],
+        "lon": [
+          2.763,
+          17.638
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:22:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfnz",
+      "id": 63,
+      "name": "Zephr-HD 2 km",
+      "long_name": "Zephr-HD 2 km (New Zealand)",
+      "resolution_km": 2,
+      "period_h": 6,
+      "hours": {
+        "start": 11,
+        "end": 145,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -49.471,
+          -33.559
+        ],
+        "lon": [
+          163.74,
+          179.947
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:52:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfjp",
+      "id": 70,
+      "name": "Zephr-HD 2.6 km",
+      "long_name": "Zephr-HD 2.6 km (Japan)",
+      "resolution_km": 2.6,
+      "period_h": 6,
+      "hours": {
+        "start": 15,
+        "end": 125,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          26.294,
+          47.951
+        ],
+        "lon": [
+          126.366,
+          151.218
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:57:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfeu",
+      "id": 64,
+      "name": "Zephr-HD 2.6 km",
+      "long_name": "Zephr-HD 2.6 km (Europe)",
+      "resolution_km": 2.6,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 109,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          35.358,
+          65.561
+        ],
+        "lon": [
+          -23.173,
+          37.133
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:26:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfsa",
+      "id": 74,
+      "name": "Zephr-HD 2.7 km",
+      "long_name": "Zephr-HD 2.7 km (South Africa)",
+      "resolution_km": 2.7,
+      "period_h": 6,
+      "hours": {
+        "start": 4,
+        "end": 138,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -35.85,
+          -16.999
+        ],
+        "lon": [
+          11.492,
+          34.475
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T06:27:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfeau",
+      "id": 75,
+      "name": "Zephr-HD 2.5 km",
+      "long_name": "Zephr-HD 2.5 km (Eastern Australia)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 13,
+        "end": 147,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -43.993,
+          -19.223
+        ],
+        "lon": [
+          131.074,
+          154.51
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:35:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfme",
+      "id": 119,
+      "name": "Zephr-HD 2.6 km",
+      "long_name": "Zephr-HD 2.6 km (Middle East)",
+      "resolution_km": 2.6,
+      "period_h": 6,
+      "hours": {
+        "start": 4,
+        "end": 114,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          27.64,
+          35.82
+        ],
+        "lon": [
+          30.785,
+          39.952
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T07:26:03Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfus",
+      "id": 128,
+      "name": "Zephr-HD 3 km",
+      "long_name": "Zephr-HD 3 km (USA)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 5,
+        "end": 118,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          21.903,
+          54.613
+        ],
+        "lon": [
+          -129.583,
+          -66.148
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:41:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfar",
+      "id": 69,
+      "name": "Zephr-HD 3.3 km",
+      "long_name": "Zephr-HD 3.3 km (Argentina)",
+      "resolution_km": 3.3,
+      "period_h": 6,
+      "hours": {
+        "start": 3,
+        "end": 137,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -44.745,
+          -23.691
+        ],
+        "lon": [
+          -75.55,
+          -53.743
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T14:55:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfwa",
+      "id": 62,
+      "name": "Zephr-HD 3.3 km",
+      "long_name": "Zephr-HD 3.3 km (Western Australia)",
+      "resolution_km": 3.3,
+      "period_h": 6,
+      "hours": {
+        "start": 16,
+        "end": 126,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -36.267,
+          -23.23
+        ],
+        "lon": [
+          112.073,
+          123.983
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T14:27:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfbr",
+      "id": 68,
+      "name": "Zephr-HD 5 km",
+      "long_name": "Zephr-HD 5 km (Brazil)",
+      "resolution_km": 5,
+      "period_h": 6,
+      "hours": {
+        "start": 3,
+        "end": 114,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -34.702,
+          2.362
+        ],
+        "lon": [
+          -64.324,
+          -31.854
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T11:53:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "swrfind",
+      "id": 80,
+      "name": "Zephr-HD 3.3 km",
+      "long_name": "Zephr-HD 3.3 km (Indochina)",
+      "resolution_km": 3.3,
+      "period_h": 6,
+      "hours": {
+        "start": 17,
+        "end": 103,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          4.646,
+          25.598
+        ],
+        "lon": [
+          96.096,
+          115.005
+        ]
+      },
+      "update_time": "",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T14:14:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfcanf",
+      "id": 962,
+      "name": "WRF* 1–3 km",
+      "long_name": "WRF* 1–3 km (Canary)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          26.605,
+          30.665
+        ],
+        "lon": [
+          -17.635,
+          -12.615
+        ]
+      },
+      "update_time": "+6 hours +45 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "composite": {
+        "models": [
+          "uwrfxcan",
+          "uwrffue",
+          "uwrfgc"
+        ],
+        "resolution_km": [
+          1,
+          3
+        ]
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:41:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrffue",
+      "id": 903,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Fue/Lan)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          27.783,
+          29.503
+        ],
+        "lon": [
+          -14.625,
+          -13.248
+        ]
+      },
+      "update_time": "+6 hours +40 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:37:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfgc",
+      "id": 904,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (GC/Ten)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          27.498,
+          28.856
+        ],
+        "lon": [
+          -17.148,
+          -15.092
+        ]
+      },
+      "update_time": "+6 hours +40 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:37:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfxcan",
+      "id": 961,
+      "name": "WRF* 3 km",
+      "long_name": "WRF* 3 km (Canary)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          26.593,
+          30.683
+        ],
+        "lon": [
+          -17.657,
+          -12.587
+        ]
+      },
+      "update_time": "+6 hours +40 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:37:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfgrf",
+      "id": 927,
+      "name": "WRF* 1–3 km",
+      "long_name": "WRF* 1–3 km (Greece)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          33.855,
+          39.425
+        ],
+        "lon": [
+          23.005,
+          29.985
+        ]
+      },
+      "update_time": "+6 hours +20 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "composite": {
+        "models": [
+          "uwrfxgr",
+          "uwrfgrrk",
+          "uwrfgrpn",
+          "uwrfgrka",
+          "uwrfgrcr"
+        ],
+        "resolution_km": [
+          1,
+          3
+        ]
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:16:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfgrrk",
+      "id": 905,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Rho/Kos)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          35.723,
+          37.769
+        ],
+        "lon": [
+          26.542,
+          29.032
+        ]
+      },
+      "update_time": "+6 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:12:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfgrpn",
+      "id": 906,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Par/Nax)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          36.146,
+          37.795
+        ],
+        "lon": [
+          24.27,
+          26.274
+        ]
+      },
+      "update_time": "+6 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:12:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfgrka",
+      "id": 921,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Karpathos)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          35.168,
+          35.986
+        ],
+        "lon": [
+          26.58,
+          27.619
+        ]
+      },
+      "update_time": "+6 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:12:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfgrcr",
+      "id": 922,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Crete)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          34.742,
+          35.632
+        ],
+        "lon": [
+          25.459,
+          26.536
+        ]
+      },
+      "update_time": "+6 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:12:01Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfxgr",
+      "id": 965,
+      "name": "WRF* 3 km",
+      "long_name": "WRF* 3 km (Greece)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          33.834,
+          39.439
+        ],
+        "lon": [
+          23.01,
+          29.991
+        ]
+      },
+      "update_time": "+6 hours +15 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:12:05Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfcau",
+      "id": 123,
+      "name": "WRF 1 km",
+      "long_name": "WRF 1 km (Canary)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          27.294,
+          29.619
+        ],
+        "lon": [
+          -17.225,
+          -12.971
+        ]
+      },
+      "update_time": "+10 hours +0 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T09:58:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfeuh",
+      "id": 21,
+      "name": "WRF 9 km",
+      "long_name": "WRF 9 km (Europe)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          33.251,
+          59.677
+        ],
+        "lon": [
+          -21.119,
+          41.107
+        ]
+      },
+      "update_time": "+7 hours +25 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:22:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfegh",
+      "id": 23,
+      "name": "WRF 9 km",
+      "long_name": "WRF 9 km (Egypt)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          24.596,
+          35.333
+        ],
+        "lon": [
+          29.359,
+          38.639
+        ]
+      },
+      "update_time": "+6 hours +30 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:27:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfcah",
+      "id": 22,
+      "name": "WRF 9 km",
+      "long_name": "WRF 9 km (Canary)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          22.421,
+          35.638
+        ],
+        "lon": [
+          -22.666,
+          -5.673
+        ]
+      },
+      "update_time": "+12 hours +5 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T12:02:03Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "harmeu",
+      "id": 57,
+      "name": "HARMONIE 5 km",
+      "long_name": "HARMONIE 5 km (EU)",
+      "resolution_km": 5,
+      "period_h": 3,
+      "hours": {
+        "start": 0,
+        "end": 60,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          37.713,
+          69.575
+        ],
+        "lon": [
+          -42.083,
+          38.77
+        ]
+      },
+      "update_time": "+4 hours +10 minutes",
+      "source": {
+        "provider": "Royal Netherlands Meteorological Institute (KNMI)",
+        "attribution": "Source: KNMI, CC BY 4.0. Modified by Windguru.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://dataplatform.knmi.nl"
+      },
+      "status": {
+        "run": "2026-12-04T09:00:00Z",
+        "updated": "2026-12-04T13:11:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "iconeu",
+      "id": 43,
+      "name": "ICON 7 km",
+      "long_name": "ICON 7 km (Europe)",
+      "resolution_km": 7,
+      "period_h": 3,
+      "hours": {
+        "start": 0,
+        "end": 75,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          24.906,
+          71.656
+        ],
+        "lon": [
+          -25.406,
+          63.969
+        ]
+      },
+      "update_time": "+3 hours +55 minutes",
+      "source": {
+        "provider": "Deutscher Wetterdienst (DWD)",
+        "attribution": "Data basis: Deutscher Wetterdienst, own elements added/modified by Windguru. CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.dwd.de"
+      },
+      "status": {
+        "run": "2026-12-04T09:00:00Z",
+        "updated": "2026-12-04T12:21:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "ewam",
+      "id": 46,
+      "name": "EWAM 5 km",
+      "long_name": "EWAM 5 km (waves Europe) ",
+      "resolution_km": 5,
+      "period_h": 12,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": true,
+      "pro": true,
+      "extent": {
+        "lat": [
+          30,
+          66
+        ],
+        "lon": [
+          -10.5,
+          42
+        ]
+      },
+      "update_time": "+4 hours +40 minutes",
+      "source": {
+        "provider": "Deutscher Wetterdienst (DWD)",
+        "attribution": "Data basis: Deutscher Wetterdienst, own elements added/modified by Windguru. CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.dwd.de"
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T04:37:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfsa",
+      "id": 36,
+      "name": "WRF 9 km",
+      "long_name": "WRF 9 km (South Africa)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -39.024,
+          -18.538
+        ],
+        "lon": [
+          10.282,
+          35.712
+        ]
+      },
+      "update_time": "+6 hours +55 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T12:52:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfea",
+      "id": 39,
+      "name": "WRF 9 km",
+      "long_name": "WRF 9 km (East Asia)",
+      "resolution_km": 9,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          17.146,
+          47.361
+        ],
+        "lon": [
+          104.108,
+          153.884
+        ]
+      },
+      "update_time": "+8 hours +5 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T14:02:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "wrfarg",
+      "id": 29,
+      "name": "WRF 12 km",
+      "long_name": "WRF 12 km (Argentina)",
+      "resolution_km": 12,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 78,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          -49.779,
+          -18.835
+        ],
+        "lon": [
+          -83.43,
+          -34.578
+        ]
+      },
+      "update_time": "+7 hours +30 minutes",
+      "source": {
+        "provider": "Windguru & partners",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T13:27:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "hrrr",
+      "id": 55,
+      "name": "HRRR 3 km",
+      "long_name": "HRRR 3 km (US)",
+      "resolution_km": 3,
+      "period_h": 1,
+      "hours": {
+        "start": 0,
+        "end": 34,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          21.138,
+          52.616
+        ],
+        "lon": [
+          -134.095,
+          -60.917
+        ]
+      },
+      "update_time": "+1 hours +50 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T14:00:00Z",
+        "updated": "2026-12-04T15:26:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "rrfs",
+      "id": 125,
+      "name": "RRFS 3 km",
+      "long_name": "RRFS 3 km (US)",
+      "resolution_km": 3,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 84,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          21.121,
+          52.618
+        ],
+        "lon": [
+          -134.121,
+          -60.899
+        ]
+      },
+      "update_time": "+1 hours +50 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T14:25:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "hrdps",
+      "id": 54,
+      "name": "HRDPS 2.5 km",
+      "long_name": "HRDPS 2.5 km (Canada)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 48,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          27.284,
+          70.616
+        ],
+        "lon": [
+          -152.735,
+          -40.694
+        ]
+      },
+      "update_time": "+4 hours +25 minutes",
+      "source": {
+        "provider": "Environment and Climate Change Canada (MSC)",
+        "attribution": "Data Source: Environment and Climate Change Canada. Modified by Windguru.",
+        "license": "ECCC Data Servers End-use Licence",
+        "license_url": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+        "url": "https://eccc-msc.github.io/open-data/"
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:34:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "rap",
+      "id": 56,
+      "name": "RAP 13 km",
+      "long_name": "RAP 13 km (US)",
+      "resolution_km": 13,
+      "period_h": 1,
+      "hours": {
+        "start": 0,
+        "end": 21,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          16.281,
+          58.365
+        ],
+        "lon": [
+          -139.856,
+          -57.381
+        ]
+      },
+      "update_time": "+1 hours +5 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T14:00:00Z",
+        "updated": "2026-12-04T15:04:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "rrfshi",
+      "id": 126,
+      "name": "RRFS 2.5 km",
+      "long_name": "RRFS 2.5 km (Hawaii)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 84,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          18.061,
+          23.099
+        ],
+        "lon": [
+          -161.537,
+          -153.852
+        ]
+      },
+      "update_time": "+1 hours +50 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T14:23:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "uwrfhw",
+      "id": 911,
+      "name": "WRF* 1 km",
+      "long_name": "WRF* 1 km (Maui/Oahu)",
+      "resolution_km": 1,
+      "period_h": 6,
+      "hours": {
+        "start": 1,
+        "end": 30,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          20.109,
+          22.044
+        ],
+        "lon": [
+          -158.521,
+          -155.758
+        ]
+      },
+      "update_time": "+5 hours +0 minutes",
+      "source": {
+        "provider": "Windguru",
+        "attribution": null,
+        "license": null,
+        "license_url": null,
+        "url": null
+      },
+      "status": {
+        "run": "2026-12-04T06:00:00Z",
+        "updated": "2026-12-04T10:57:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "rrfspr",
+      "id": 127,
+      "name": "RRFS 2.5 km",
+      "long_name": "RRFS 2.5 km (Caribbean)",
+      "resolution_km": 2.5,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 84,
+        "step": 1
+      },
+      "wave": false,
+      "pro": true,
+      "extent": {
+        "lat": [
+          15,
+          22.016
+        ],
+        "lon": [
+          -75.512,
+          -62.495
+        ]
+      },
+      "update_time": "+1 hours +50 minutes",
+      "source": {
+        "provider": "NOAA / National Weather Service (NCEP)",
+        "attribution": "Source: NOAA/NWS/NCEP (public domain). Modified by Windguru; not endorsed by NOAA.",
+        "license": "Public domain (US Government work)",
+        "license_url": "https://www.weather.gov/disclaimer",
+        "url": "https://www.ncep.noaa.gov"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T14:23:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "icon",
+      "id": 45,
+      "name": "ICON 13 km",
+      "long_name": "ICON 13 km (World)",
+      "resolution_km": 13,
+      "period_h": 6,
+      "hours": {
+        "start": 0,
+        "end": 180,
+        "step": 1
+      },
+      "wave": false,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -89.913,
+          89.915
+        ],
+        "lon": [
+          -180,
+          180
+        ]
+      },
+      "update_time": "+3 hours +45 minutes",
+      "source": {
+        "provider": "Deutscher Wetterdienst (DWD)",
+        "attribution": "Data basis: Deutscher Wetterdienst, own elements added/modified by Windguru. CC BY 4.0.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://www.dwd.de"
+      },
+      "status": {
+        "run": "2026-12-04T12:00:00Z",
+        "updated": "2026-12-04T15:47:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "gdps",
+      "id": 59,
+      "name": "GDPS 15 km",
+      "long_name": "GDPS 15 km (World)",
+      "resolution_km": 15,
+      "period_h": 12,
+      "hours": {
+        "start": 0,
+        "end": 240,
+        "step": 1
+      },
+      "wave": false,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -90,
+          90
+        ],
+        "lon": [
+          -180,
+          179.925
+        ]
+      },
+      "update_time": "+4 hours +55 minutes",
+      "source": {
+        "provider": "Environment and Climate Change Canada (MSC)",
+        "attribution": "Data Source: Environment and Climate Change Canada. Modified by Windguru.",
+        "license": "ECCC Data Servers End-use Licence",
+        "license_url": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+        "url": "https://eccc-msc.github.io/open-data/"
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T05:13:02Z"
+      },
+      "in_plan": true
+    },
+    {
+      "model": "gdwps",
+      "id": 60,
+      "name": "GDWPS 25 km",
+      "long_name": "GDWPS 25 km (waves)",
+      "resolution_km": 25,
+      "period_h": 12,
+      "hours": {
+        "start": 0,
+        "end": 240,
+        "step": 1
+      },
+      "wave": true,
+      "pro": false,
+      "extent": {
+        "lat": [
+          -90,
+          90
+        ],
+        "lon": [
+          -179.75,
+          180
+        ]
+      },
+      "update_time": "+5 hours +0 minutes",
+      "source": {
+        "provider": "Environment and Climate Change Canada (MSC)",
+        "attribution": "Data Source: Environment and Climate Change Canada. Modified by Windguru.",
+        "license": "ECCC Data Servers End-use Licence",
+        "license_url": "https://eccc-msc.github.io/open-data/licence/readme_en/",
+        "url": "https://eccc-msc.github.io/open-data/"
+      },
+      "status": {
+        "run": "2026-12-04T00:00:00Z",
+        "updated": "2026-12-04T05:10:02Z"
+      },
+      "in_plan": true
+    }
+  ],
+  "meta": {
+    "cost": 0,
+    "cached": false,
+    "request_id": "6efbf337611556ff"
+  }
+}
