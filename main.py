@@ -15,9 +15,9 @@ load_dotenv(BASE_DIR / ".env")
 API_KEY = os.getenv("WG_API_KEY")
 BASE_URL = "https://api.windguru.cz/v1"
 
-# Współrzędne Monte Fitz Roy
-LAT = -49.2712
-LON = -73.0432
+# Współrzędne Cerro Torre
+LAT = -49.2933
+LON = -73.0983
 
 SUMMIT_ALTITUDE = 3405
 
