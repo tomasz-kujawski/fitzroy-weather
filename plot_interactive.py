@@ -139,7 +139,8 @@ fig.update_layout(
     title="Prognoza pogody dla Monte Fitz Roy",
     dragmode="pan",  # Umożliwia płynne przesuwanie wykresu palcem jak mapy
     height=1000,  # Zapewnia odpowiednią wysokość dla 4 subresów na telefonie
-    margin=dict(l=50, r=20, t=50, b=50),
+    margin=dict(l=50, r=20, t=50, b=50)
+)
 
 fig.update_xaxes(
     rangeslider=dict(visible=True, thickness=20),  # Grubszy suwak pod palec
