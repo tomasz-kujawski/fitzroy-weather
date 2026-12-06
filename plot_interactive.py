@@ -136,7 +136,7 @@ fig.add_hline(y=0, line_dash="dash", line_color="gray", row=2, col=1)
 
 # Konfiguracja układu, suwaka i grupowania słupków
 fig.update_layout(
-    title="Prognoza pogody dla Monte Fitz Roy",
+    title="Prognoza pogody dla Cerro Torre",
     dragmode="pan",  # Umożliwia płynne przesuwanie wykresu palcem jak mapy
     height=1000,  # Zapewnia odpowiednią wysokość dla 4 subresów na telefonie
     margin=dict(l=50, r=20, t=50, b=50)
