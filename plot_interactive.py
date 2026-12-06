@@ -143,7 +143,7 @@ fig.update_layout(
 )
 
 fig.update_xaxes(
-    rangeslider=dict(visible=True, thickness=20),  # Grubszy suwak pod palec
+    rangeslider=dict(visible=True, thickness=0.15),  # Grubszy suwak pod palec
     row=4,
     col=1,
 )
