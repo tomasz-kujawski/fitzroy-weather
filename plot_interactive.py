@@ -136,16 +136,15 @@ fig.add_hline(y=0, line_dash="dash", line_color="gray", row=2, col=1)
 
 # Konfiguracja układu, suwaka i grupowania słupków
 fig.update_layout(
-    title="Monte Fitz Roy – Interaktywna analiza modeli pogodowych",
-    height=1000,
-    barmode="group",  # Słupki opadów dla modeli obok siebie, zamiast na sobie
-    hovermode="x unified",
-    xaxis4=dict(
-        dtick=3600000 * 6,
-        tickformat="%d.%m %H:%M",
-        rangeslider=dict(visible=True, thickness=0.03),
-    ),
+    title="Prognoza pogody dla Monte Fitz Roy",
+    dragmode="pan",  # Umożliwia płynne przesuwanie wykresu palcem jak mapy
+    height=1000,  # Zapewnia odpowiednią wysokość dla 4 subresów na telefonie
+    margin=dict(l=50, r=20, t=50, b=50),
+
+fig.update_xaxes(
+    rangeslider=dict(visible=True, thickness=20),  # Grubszy suwak pod palec
+    row=4,
+    col=1,
 )
 
-fig.update_xaxes(showgrid=True, gridwidth=1, gridcolor="LightGray")
 fig.write_html("index.html")
