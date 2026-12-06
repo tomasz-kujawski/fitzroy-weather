@@ -7535,9 +7535,9 @@
     }
   ],
   "meta": {
-    "cost": 6,
-    "cached": false,
-    "request_id": "92a6bf48da6ff73c",
+    "cost": 3,
+    "cached": true,
+    "request_id": "4bc013d849a989ae",
     "attribution": [
       {
         "provider": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
