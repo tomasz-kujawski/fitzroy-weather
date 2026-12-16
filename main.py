@@ -19,7 +19,7 @@ BASE_URL = "https://api.windguru.cz/v1"
 LAT = -49.2483
 LON = -73.0358
 
-SUMMIT_ALTITUDE = 3405
+SUMMIT_ALTITUDE = 2574
 
 # Modele do sprawdzenia
 MODELS = ["ifs", "gfs", "icon"]
