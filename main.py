@@ -16,8 +16,8 @@ API_KEY = os.getenv("WG_API_KEY")
 BASE_URL = "https://api.windguru.cz/v1"
 
 # Współrzędne Cerro Torre
-LAT = -49.2933
-LON = -73.0983
+LAT = -49.2483
+LON = -73.0358
 
 SUMMIT_ALTITUDE = 3405
 
